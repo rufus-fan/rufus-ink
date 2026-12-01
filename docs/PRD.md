@@ -285,7 +285,7 @@ Pagefind 前端组件（PFSearch）；索引在构建时生成，依赖 `theme.p
 1. **职业经历**：与首页相同的 Timeline（⚠️T4 双份维护）。
 2. **工具箱**：ToolSection × 5 类，数据结构 `{ name, description, href, icon, color?, deprecated? }`：
    - AI（4）：Claude Code、Codex、Trae、Hermes
-   - 开发（5）：VS Code、GitHub、CloudFlare、UTM、影刀RPA（deprecated: 'AI替代'）
+   - 开发（5）：VS Code、GitHub、CloudFlare、UTM、影刀RPA
    - 写作（3）：Obsidian、Xmind、飞书多维表格
    - 设计与媒体（3）：Figma、Axure、Premiere
    - 开发环境（3）：MacOS、Ubuntu、Windows11
